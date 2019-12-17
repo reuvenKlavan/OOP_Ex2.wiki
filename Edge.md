@@ -1,0 +1,1 @@
+![](https://fontmeme.com/permalink/191217/77b45a07bc7dc49e7611c1b8af0e4dc6.png)
